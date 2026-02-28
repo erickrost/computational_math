@@ -16,3 +16,18 @@ print('perimeter', my_triangle.perimeter())
 
 # First Activity:
 
+def minha_soma_vargs(*args):
+    soma = 0
+    for numero in args:
+        soma += numero
+
+    media = soma / len(args)
+
+    return soma, media
+
+
+if __name__ == "__main__":
+    soma, media = minha_soma_vargs(10, 20, 30, 40)
+
+    print("Soma:", soma)
+    print("Média:", media)
